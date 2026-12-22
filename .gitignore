@@ -1,0 +1,100 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+
+# Cache files only. Patterns without a leading slash match at any depth.
+
+# Generic
+.cache/
+.caches/
+*.cache
+*.cache-*
+.parcel-cache/
+.sass-cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.ipynb_checkpoints/
+.tox/
+.nox/
+
+# JavaScript / TypeScript
+.npm/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.turbo/
+.next/cache/
+.nuxt/
+.angular/cache/
+.svelte-kit/
+.vite/
+.docusaurus/
+.expo/
+node_modules/.cache/
+.yarn/cache/
+.pnpm-store/
+
+# .NET / Visual Studio
+*_wpftmp.*
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Java / Kotlin / Android
+.gradle/
+.kotlin/
+*.class
+.cxx/
+
+# C / C++
+.ccache/
+.clangd/
+CMakeCache.txt
+*.gch
+*.pch
+
+# PHP / Laravel
+.phpunit.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+.phpcs-cache
+bootstrap/cache/*.php
+storage/framework/cache/data/
+
+# Ruby
+.bundle/
+.rubocop_cache/
+
+# Dart / Flutter
+.dart_tool/
+
+# Swift / Xcode
+DerivedData/
+
+# Elixir / Haskell / Zig / Scala
+_build/
+.stack-work/
+.zig-cache/
+zig-cache/
+.bloop/
+.metals/
+
+# Terraform
+.terraform/
+
+# OS caches
+Thumbs.db
+ehthumbs.db
+.DS_Store
